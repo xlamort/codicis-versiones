@@ -1,12 +1,19 @@
-# codiCIS
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="guia/logo-oscuro.png">
+    <img src="guia/logo-claro.png" alt="codiCIS" width="380">
+  </picture>
+</p>
+
+<p align="center"><strong>Herramienta de ayuda a la codificación de encuestas del CIS</strong></p>
+
+<p align="center"><a href="https://github.com/xlamort/codicis-versiones/releases/latest"><strong>⬇ Descargar la última versión</strong></a></p>
 
 codiCIS te ayuda a codificar las respuestas de las encuestas del CIS mientras haces la entrevista. Escribes lo que te dice la persona y te indica qué marcar en **Ocupación, Situación laboral, Estudios, Problemas e ICC**. Te muestra también qué dice la norma y con qué códigos se suele confundir.
 
 - Funciona sin conexión y nunca envía lo que escribes.
 - Puedes usarlo como **extensión de Chrome**, en el panel lateral junto a la encuesta, o como **página** que se abre con doble clic.
 - Es una herramienta personal, sin ánimo de lucro y no avalada por el CIS ni por el INE. Ante cualquier duda, consulta con tu JE.
-
-**[⬇ Descargar la última versión](https://github.com/xlamort/codicis-versiones/releases/latest)**
 
 <img src="guia/4-panel.png" alt="codiCIS en el panel lateral: al escribir «camarero en un bar» indica Marca 5" width="300">
 
