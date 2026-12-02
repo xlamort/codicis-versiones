@@ -15,7 +15,9 @@ codiCIS te ayuda a codificar las respuestas de las encuestas del CIS mientras ha
 - Puedes usarlo como **extensión de Chrome**, en el panel lateral junto a la encuesta, o como **página** que se abre con doble clic.
 - Es una herramienta personal, sin ánimo de lucro y no avalada por el CIS ni por el INE. Ante cualquier duda, consulta con tu JE.
 
-<img src="guia/4-panel.png" alt="codiCIS en el panel lateral: al escribir «camarero en un bar» indica Marca 5" width="300">
+![codiCIS en el panel lateral de Chrome, junto a un cuestionario de ejemplo: al escribir «camarero en un bar» indica Marca 5](guia/codicis-en-chrome.png)
+
+<sub>Imagen de ejemplo: la ventana de Chrome y el cuestionario están simplificados; el panel de la derecha es codiCIS tal cual.</sub>
 
 ## Cómo se instala la extensión de Chrome
 
