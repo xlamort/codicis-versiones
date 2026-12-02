@@ -51,20 +51,49 @@ En [la última versión](https://github.com/xlamort/codicis-versiones/releases/l
 
 > codiCIS no puede leer ni tocar la página de la encuesta: solo usa el panel lateral.
 
-## Cómo se usa
+## Qué puedes hacer con codiCIS
 
-1. Elige la pregunta en las pestañas de arriba: Estudios, Situación, Ocupación, Problemas o ICC.
-2. Escribe lo que te dice la persona, con sus palabras.
-3. Haz lo que diga el recuadro de resultado:
-   - **Marca…**: el código que corresponde.
-   - **Repregunta**: falta un dato para decidir. Debajo se explica cuál.
-   - **Anota el literal**: no hay un código claro. Anota la respuesta tal como la dice; el botón **Copiar** la copia por ti.
+codiCIS sirve para dos cosas.
 
-Lo que cambia en cada pregunta:
+### 1. Consultar códigos en el día a día, sin buscar en los PDF
+
+En vez de abrir las instrucciones y buscar con Ctrl+F, escribe la respuesta tal como te la dicen y tienes al momento el código y lo que dice la norma sobre él. Escribir deprisa no es problema: entiende erratas, palabras sin acentos y abreviaturas de chat (*q*, *xq*, *gob*…), y debajo del resultado pone «Entendido como: …» para que veas cómo lo ha leído.
+
+Cada pestaña tiene además su tabla de consulta, para tenerla siempre a mano:
+
+| Pestaña | Qué puedes consultar |
+|---|---|
+| **Estudios** | *Cursos y código de cada titulación*: los planes actuales, la Ley de 1970 y los anteriores, con los cursos de cada uno y su código. Si escribes la edad, resalta en azul lo más probable para su generación. |
+| **Situación laboral** | *Consulta rápida*: los casos que más dudas dan (ERTE, baja médica, PER, empleada de hogar, incapacidad, IMV, becarios…) con su código. |
+| **Ocupación** | *Los 10 grandes grupos*, con los oficios de cada uno. Resalta las palabras que coinciden con lo que has escrito. |
+| **Problemas** | *Libro de códigos del CIS*, con los códigos del cuestionario del mes marcados («en el cuestionario»). Un interruptor muestra también los que no están en el cuestionario, que van a Otros con el literal. |
+| **ICC** | *Códigos de esta pregunta*, y con cuáles se confunde cada uno, para las cuatro preguntas: ahora mejor, ahora peor, en seis meses mejor y en seis meses peor. |
+
+### 2. Ayuda a codificar cuando hay dudas
+
+codiCIS no solo busca palabras: lleva programadas las reglas de las instrucciones de codificación y las decisiones de Codificación, y las aplica a lo que escribes. Por eso puede resolver casos que con una búsqueda se codificarían mal:
+
+- **Prioridades de la norma.** «Jubilado, pero sigo trabajando» → 1: si trabaja, prima el trabajo. «Mi marido es el que trabaja» no cuenta como que trabaje quien responde.
+- **Casos que la norma separa.** Ayudante de albañil (9) frente a albañil (7); camarero de bar (5) frente a camarero de hotel (9); la luz cara (42) frente a la vida cara (8).
+- **Lo que ya terminó.** En Estudios, «estoy en 2.º de Bachillerato» se codifica por lo último que terminó, y avisa si un curso no existe en ese plan de estudios.
+- **Varias respuestas a la vez.** En Problemas, escribe los tres separados por comas y te da el código de cada uno, en orden. Detecta el código repetido y el «ninguno» que deja vacíos los siguientes. Un comentario tras la coma («el Gobierno, que lo hace fatal») no cuenta como otro problema.
+- **Saber cuándo no decidir.** Si la respuesta es vaga o le falta un dato, no se inventa un código: te dice qué preguntar o que anotes el literal.
+
+El recuadro de resultado te dice qué hacer:
+
+- **Marca…**: el código que corresponde, con *Qué dice la norma* debajo para que puedas comprobarlo.
+- **Repregunta**: falta un dato para decidir. Te dice qué preguntar, sin sugerir la respuesta, y en *Otras opciones* qué marcar según lo que conteste.
+- **Anota el literal**: según la norma no hay un código claro. Puede orientarte con el código más probable, pero solo como orientación. El botón **Copiar** copia el literal ya limpio para pegarlo.
+
+En cualquier pestaña, *Indicaciones* resume las pautas generales de esa pregunta.
+
+> codiCIS orienta, pero quien codifica eres tú. Ante cualquier duda, consulta con tu JE.
+
+### Cómo se escribe en cada pestaña
 
 - **Problemas**: elige arriba *España* o *Personales* y escribe los problemas en el orden en que los dice, separados por comas: `el paro, la vivienda, los políticos`.
 - **ICC**: elige arriba la pregunta (*Ahora mejor*, *Ahora peor*, *6 meses mejor*, *6 meses peor*). Si da varios motivos, sepáralos con comas.
-- **Estudios**: si sabes la edad, escríbela. Ayuda con los planes de estudio antiguos (EGB, BUP, bachiller elemental…).
+- **Estudios**: si sabes la edad, escríbela. Ayuda con los planes de estudio antiguos (EGB, BUP, Bachiller Elemental…).
 
 Atajos de teclado:
 
