@@ -39,7 +39,15 @@ En [la última versión](https://github.com/xlamort/codicis-versiones/releases/l
 
 6. Fija el icono para tenerlo a mano: pulsa la pieza de puzle 🧩, junto a la barra de direcciones, y luego la chincheta 📌 que hay al lado de codiCIS.
 
-Para abrir codiCIS, pulsa su icono o usa el atajo **Ctrl+Mayús+Y**. Se abre en el panel lateral, al lado de la encuesta.
+## Abrir y cerrar codiCIS
+
+- **Icono:** pulsa el icono de codiCIS, junto a la barra de direcciones, para abrir el panel lateral al lado de la encuesta. Púlsalo otra vez para cerrarlo.
+- **Teclado:** **Ctrl + Mayús + Y** abre y cierra el panel.
+- **La ×** de la parte de arriba del panel también lo cierra.
+
+![Ventana de Chrome con codiCIS abierto en el panel lateral: el icono de codiCIS junto a la barra de direcciones abre y cierra el panel, el atajo Ctrl + Mayús + Y hace lo mismo y la × del panel lo cierra](guia/4-abrir-y-cerrar.png)
+
+<sub>Imagen de ejemplo: la ventana de Chrome y el cuestionario están simplificados; el panel de la derecha es codiCIS tal cual.</sub>
 
 > codiCIS no puede leer ni tocar la página de la encuesta: solo usa el panel lateral.
 
@@ -62,7 +70,7 @@ Atajos de teclado:
 
 | Atajo | Qué hace |
 |---|---|
-| Ctrl+Mayús+Y | Abre codiCIS en el panel lateral |
+| Ctrl+Mayús+Y | Abre y cierra codiCIS en el panel lateral |
 | Alt+1 … Alt+5 | Cambia de pestaña |
 | Alt+6 … Alt+9 | En la ICC, cambia de pregunta |
 | Esc | Borra lo escrito |
