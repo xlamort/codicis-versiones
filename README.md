@@ -75,6 +75,12 @@ Primero descarga `codiCIS-extension-….zip` como se explica en [Cómo se descar
 
    ![Botón «Cargar descomprimida»](guia/2-cargar-descomprimida.png)
 
+   Se abre una ventana para elegir la carpeta. Ve a donde descomprimiste el zip, haz un clic en la carpeta de codiCIS para marcarla y pulsa **Seleccionar carpeta**:
+
+   ![Ventana «Seleccionar carpeta» de Windows: en Documentos está marcada la carpeta codiCIS y se pulsa el botón «Seleccionar carpeta»](guia/2b-seleccionar-carpeta.png)
+
+   <sub>Imagen de ejemplo: la ventana de Windows está simplificada y puede verse algo distinta en tu ordenador.</sub>
+
 5. Ya aparece codiCIS en la lista, con el interruptor activado.
 
    ![codiCIS instalada en la lista de extensiones](guia/3-instalada.png)
@@ -82,6 +88,10 @@ Primero descarga `codiCIS-extension-….zip` como se explica en [Cómo se descar
 6. Fija el icono para tenerlo a mano: pulsa la pieza de puzle 🧩, junto a la barra de direcciones, y luego la chincheta 📌 que hay al lado de codiCIS.
 
 ## Abrir y cerrar codiCIS
+
+<p align="center"><img src="guia/abrir-y-cerrar.gif" width="760" alt="Animación: al pulsar el icono de codiCIS se abre el panel lateral junto a la encuesta y al pulsarlo otra vez se cierra; con Ctrl + Mayús + Y pasa lo mismo; y la × de arriba del panel también lo cierra"></p>
+
+<p align="center"><sub>Animación de ejemplo: la ventana de Chrome y el cuestionario están simplificados; el panel es codiCIS tal cual.</sub></p>
 
 - **Icono:** pulsa el icono de codiCIS, junto a la barra de direcciones, para abrir el panel lateral al lado de la encuesta. Púlsalo otra vez para cerrarlo.
 - **Teclado:** **Ctrl + Mayús + Y** abre y cierra el panel.
