@@ -26,7 +26,6 @@ codiCIS viene en dos formatos. Las respuestas son las mismas en los dos: solo ca
 | | Extensión de Chrome | Página (archivo HTML) |
 |---|---|---|
 | **Dónde se ve** | En el panel lateral de Chrome, al lado de la encuesta | En una pestaña o ventana aparte del navegador |
-| **Navegador** | Solo Google Chrome | Cualquiera: Chrome, Edge, Firefox… |
 | **Instalación** | Unos minutos, una sola vez (ver más abajo) | Ninguna: se abre con doble clic |
 | **Permisos** | Hay que activar el *Modo Desarrollador* de Chrome | No hace falta nada |
 | **Actualizar** | Botón **Buscar actualización** en el propio panel | Descargar el archivo nuevo a mano |
@@ -67,6 +66,10 @@ Primero descarga `codiCIS-extension-….zip` como se explica en [Cómo se descar
 3. Activa **Modo Desarrollador**, arriba a la derecha.
 
    ![Interruptor «Modo Desarrollador» en chrome://extensions](guia/1-modo-desarrollador.png)
+
+   > **¿Es seguro activar el Modo Desarrollador?** Sí. Este interruptor solo añade a Chrome la opción de cargar extensiones desde una carpeta del ordenador, en vez de desde la Chrome Web Store. No desactiva ninguna protección de Chrome ni da permisos nuevos a las páginas que visitas, y las extensiones que ya tienes siguen igual. Lo único que conviene es lo de siempre: cargar solo extensiones que sepas de dónde vienen, como codiCIS desde esta página.
+   >
+   > codiCIS, además, solo pide el permiso del panel lateral: no puede leer ni tocar la encuesta ni ninguna otra página, no ve tu historial y nunca envía lo que escribes. Solo se conecta a internet cuando pulsas **Buscar actualización**, para consultar el número de la última versión.
 
 4. Pulsa **Cargar descomprimida** y elige la carpeta del paso 1, la que contiene `manifest.json`.
 
