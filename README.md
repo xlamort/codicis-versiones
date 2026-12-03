@@ -123,19 +123,7 @@ Cada pestaña tiene además su tabla de consulta, para tenerla siempre a mano:
 
 ### 2. Ayuda a codificar cuando hay dudas
 
-codiCIS no solo busca palabras: lleva programadas las reglas de las instrucciones de codificación y las decisiones de Codificación, y las aplica a lo que escribes. Por eso puede resolver casos que con una búsqueda se codificarían mal:
-
-- **Prioridades de la norma.** «Jubilado, pero sigo trabajando» → 1: si trabaja, prima el trabajo. «Mi marido es el que trabaja» no cuenta como que trabaje quien responde.
-- **Casos que la norma separa.** Ayudante de albañil (9) frente a albañil (7); camarero de bar (5) frente a camarero de hotel (9); la luz cara (42) frente a la vida cara (8).
-- **Lo que ya terminó.** En Estudios, «estoy en 2.º de Bachillerato» se codifica por lo último que terminó, y avisa si un curso no existe en ese plan de estudios.
-- **Varias respuestas a la vez.** En Problemas, escribe los tres separados por comas y te da el código de cada uno, en orden. Detecta el código repetido y el «ninguno» que deja vacíos los siguientes. Un comentario tras la coma («el Gobierno, que lo hace fatal») no cuenta como otro problema.
-- **Saber cuándo no decidir.** Si la respuesta es vaga o le falta un dato, no se inventa un código: te dice qué preguntar o que anotes el literal.
-
-El recuadro de resultado te dice qué hacer:
-
-- **Marca…**: el código que corresponde, con *Qué dice la norma* debajo para que puedas comprobarlo.
-- **Repregunta**: falta un dato para decidir. Te dice qué preguntar, sin sugerir la respuesta, y en *Otras opciones* qué marcar según lo que conteste.
-- **Anota el literal**: según la norma no hay un código claro. Puede orientarte con el código más probable, pero solo como orientación. El botón **Copiar** copia el literal ya limpio para pegarlo.
+codiCIS no solo busca palabras: lleva programadas las reglas de las instrucciones de codificación y las decisiones de Codificación, y las aplica a lo que escribes. Por eso puede resolver casos que con una búsqueda se codificarían mal.
 
 En cualquier pestaña, *Indicaciones* resume las pautas generales de esa pregunta.
 
