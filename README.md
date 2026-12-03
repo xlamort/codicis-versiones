@@ -19,11 +19,50 @@ codiCIS te ayuda a codificar las respuestas de las encuestas del CIS mientras ha
 
 <sub>El panel lateral de codiCIS tal cual: en cada pestaña se escribe una respuesta y aparece lo que hay que marcar.</sub>
 
+## ¿Extensión o página? Cuál elegir
+
+codiCIS viene en dos formatos. Las respuestas son las mismas en los dos: solo cambia dónde se abre.
+
+| | Extensión de Chrome | Página (archivo HTML) |
+|---|---|---|
+| **Dónde se ve** | En el panel lateral de Chrome, al lado de la encuesta | En una pestaña o ventana aparte del navegador |
+| **Navegador** | Solo Google Chrome | Cualquiera: Chrome, Edge, Firefox… |
+| **Instalación** | Unos minutos, una sola vez (ver más abajo) | Ninguna: se abre con doble clic |
+| **Permisos** | Hay que activar el *Modo Desarrollador* de Chrome | No hace falta nada |
+| **Actualizar** | Botón **Buscar actualización** en el propio panel | Descargar el archivo nuevo a mano |
+| **Abrir y cerrar** | Icono o **Ctrl + Mayús + Y** | Doble clic en el archivo |
+
+**Elige la extensión** si haces las encuestas en Chrome y puedes instalar extensiones: es lo más cómodo, porque tienes codiCIS siempre al lado del cuestionario.
+
+**Elige la página** si:
+
+- usas otro navegador, o un ordenador que no es tuyo;
+- el ordenador es de la empresa y no te deja activar el *Modo Desarrollador* o cargar extensiones;
+- solo quieres probarlo antes de instalar nada, o pasárselo a un compañero.
+
+Puedes tener las dos a la vez sin problema.
+
+## Cómo se descargan los archivos
+
+1. Entra en [la última versión](https://github.com/xlamort/codicis-versiones/releases/latest). No hace falta tener cuenta de GitHub.
+2. Baja hasta el apartado **Assets**, al final de la versión. Si está plegado, púlsalo para desplegarlo.
+3. Pulsa el archivo que quieras para descargarlo:
+
+   | Archivo | Qué es |
+   |---|---|
+   | `codiCIS-extension-….zip` | La **extensión de Chrome**. Sigue después los pasos de instalación. |
+   | `codiCIS-….html` | La **página**. Se abre con doble clic, sin instalar nada. |
+   | *Source code (zip)* y *Source code (tar.gz)* | **No los descargues**: GitHub los añade solo y no sirven para usar codiCIS. |
+
+   Los puntos suspensivos son el número de versión, por ejemplo `codiCIS-extension-0.1.43.zip`.
+
+4. El archivo se guarda en la carpeta **Descargas**. En Chrome puedes ver lo descargado con **Ctrl + J**.
+
 ## Cómo se instala la extensión de Chrome
 
-En [la última versión](https://github.com/xlamort/codicis-versiones/releases/latest), descarga el archivo `codiCIS-extension-….zip`.
+Primero descarga `codiCIS-extension-….zip` como se explica en [Cómo se descargan los archivos](#cómo-se-descargan-los-archivos).
 
-1. **Descomprime el zip en una carpeta fija**, por ejemplo `Documentos\codiCIS`. No la borres ni la muevas después, porque Chrome carga la extensión desde ahí.
+1. **Descomprime el zip en una carpeta fija**, por ejemplo `Documentos\codiCIS`. En Windows: clic derecho sobre el zip → **Extraer todo…** → elige la carpeta → **Extraer**. No la borres ni la muevas después, porque Chrome carga la extensión desde ahí. No cargues el zip sin descomprimir: Chrome no lo acepta.
 2. En Chrome, escribe `chrome://extensions` en la barra de direcciones y pulsa Intro.
 3. Activa **Modo Desarrollador**, arriba a la derecha.
 
@@ -114,6 +153,16 @@ Al pie del panel, pulsa **Buscar actualización**. Si hay una versión nueva:
 
 Es la única vez que codiCIS se conecta a internet, y solo para consultar el número de la última versión.
 
-## Sin instalar nada
+## La página: sin instalar nada
 
-Si no quieres instalar la extensión, descarga `codiCIS-….html` de [la última versión](https://github.com/xlamort/codicis-versiones/releases/latest) y ábrelo con doble clic. Funciona igual, en una pestaña del navegador y sin conexión.
+Si no puedes o no quieres instalar la extensión, usa la página:
+
+1. Descarga `codiCIS-….html` como se explica en [Cómo se descargan los archivos](#cómo-se-descargan-los-archivos).
+2. Muévela, si quieres, a una carpeta donde la encuentres fácil, como el Escritorio o `Documentos`.
+3. Ábrela con **doble clic**. Se abre en tu navegador y funciona igual que la extensión, sin conexión.
+
+Para tenerla al lado de la encuesta, abre la página en una ventana aparte y pon las dos ventanas una junto a otra (en Windows: **tecla Windows + flecha izquierda** en una y **+ flecha derecha** en la otra).
+
+La página no avisa de las versiones nuevas: de vez en cuando, mira [la última versión](https://github.com/xlamort/codicis-versiones/releases/latest) y, si el número es mayor que el que aparece arriba en codiCIS, descarga el archivo nuevo y borra el antiguo.
+
+Para pasársela a un compañero, basta con enviarle el archivo `.html`, o pulsar **Descargar codiCIS** al pie de la página.
