@@ -32,13 +32,13 @@ codiCIS viene en dos formatos. Las respuestas son las mismas en los dos: solo ca
 | **Actualizar** | Botón **Buscar actualización** en el propio panel | Descargar el archivo nuevo a mano |
 | **Abrir y cerrar** | Icono o **Ctrl + Mayús + Y** | Doble clic en el archivo |
 
-**Elige la extensión** si haces las encuestas en Chrome y puedes instalar extensiones: es lo más cómodo, porque tienes codiCIS siempre al lado del cuestionario.
+**Elige la extensión** siempre que puedas instalarla: es lo más cómodo, porque tienes codiCIS en el panel lateral de Chrome, siempre al lado del cuestionario.
 
 **Elige la página** si:
 
-- usas otro navegador, o un ordenador que no es tuyo;
 - el ordenador es de la empresa y no te deja activar el *Modo Desarrollador* o cargar extensiones;
-- solo quieres probarlo antes de instalar nada, o pasárselo a un compañero.
+- usas un ordenador que no es tuyo y no quieres instalar nada en él;
+- solo quieres probarlo antes de instalar la extensión, o pasárselo a un compañero.
 
 Puedes tener las dos a la vez sin problema.
 
